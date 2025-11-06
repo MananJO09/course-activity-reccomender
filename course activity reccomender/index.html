@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Activity Recommender</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>📘 Course Activity Recommender</h1>
+      <div class="top-controls">
+        <div class="control-row">
+          <input id="searchInput" type="text" placeholder="Search course..." />
+          <button id="searchBtn">Search</button>
+          <button id="sortNameBtn">Sort by Name</button>
+          <button id="sortDifficultyBtn">Sort by Difficulty</button>
+          <select id="filter">
+            <option value="all">All Difficulties</option>
+            <option value="1">Difficulty 1</option>
+            <option value="2">Difficulty 2</option>
+            <option value="3">Difficulty 3</option>
+            <option value="4">Difficulty 4</option>
+            <option value="5">Difficulty 5</option>
+          </select>
+        </div>
+        <ul id="suggestions" class="suggestions"></ul>
+      </div>
+    </header>
+
+    <main>
+      <div class="left">
+        <div class="controls-compact">
+          <button id="showAll">All</button>
+          <button id="showFavorites">Favorites</button>
+          <button id="showInProgress">In Progress</button>
+          <button id="showCompleted">Completed</button>
+        </div>
+
+        <div id="courseList" class="grid"></div>
+      </div>
+
+      <div class="right">
+        <div class="card">
+          <h3>User Dashboard</h3>
+          <p id="meEntry">You — 0 XP</p>
+          <div class="progress-wrap">
+            <div id="xpBar" class="progress-bar"></div>
+          </div>
+          <p id="xpText">XP: 0</p>
+          <p id="levelText">Level: 1</p>
+          <button id="darkModeBtn">Toggle Dark Mode 🌙</button>
+        </div>
+
+        <div class="card">
+          <h3>Add New Course</h3>
+          <input id="newName" placeholder="Course name" />
+          <input id="newDifficulty" type="number" min="1" max="5" placeholder="Difficulty (1-5)" />
+          <input id="newActivity" placeholder="Activity details" />
+          <input id="newPrereq" placeholder="Prerequisites (comma-separated)" />
+          <button id="addCourseBtn">Add Course</button>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>© 2025 Course Activity Recommender | Built by Phoenix ⚡</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
